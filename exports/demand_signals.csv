@@ -1,0 +1,1201 @@
+area,date,sku,item_name,qty
+North District,2025-11-09,RICE-001,Basmati Rice,191
+North District,2025-11-09,WHEAT-001,Wheat Flour,158
+North District,2025-11-09,SUGAR-001,White Sugar,192
+North District,2025-11-09,OIL-001,Cooking Oil,163
+North District,2025-11-09,PULSE-001,Red Lentils,65
+North District,2025-11-09,PULSE-002,Chickpeas,128
+North District,2025-11-09,SALT-001,Iodized Salt,197
+North District,2025-11-09,TEA-001,Black Tea,111
+North District,2025-11-09,MILK-001,Powdered Milk,113
+North District,2025-11-09,SPICE-001,Turmeric Powder,165
+South District,2025-11-09,RICE-001,Basmati Rice,117
+South District,2025-11-09,WHEAT-001,Wheat Flour,109
+South District,2025-11-09,SUGAR-001,White Sugar,85
+South District,2025-11-09,OIL-001,Cooking Oil,162
+South District,2025-11-09,PULSE-001,Red Lentils,179
+South District,2025-11-09,PULSE-002,Chickpeas,150
+South District,2025-11-09,SALT-001,Iodized Salt,155
+South District,2025-11-09,TEA-001,Black Tea,66
+South District,2025-11-09,MILK-001,Powdered Milk,139
+South District,2025-11-09,SPICE-001,Turmeric Powder,199
+East District,2025-11-09,RICE-001,Basmati Rice,158
+East District,2025-11-09,WHEAT-001,Wheat Flour,110
+East District,2025-11-09,SUGAR-001,White Sugar,75
+East District,2025-11-09,OIL-001,Cooking Oil,101
+East District,2025-11-09,PULSE-001,Red Lentils,183
+East District,2025-11-09,PULSE-002,Chickpeas,197
+East District,2025-11-09,SALT-001,Iodized Salt,110
+East District,2025-11-09,TEA-001,Black Tea,197
+East District,2025-11-09,MILK-001,Powdered Milk,76
+East District,2025-11-09,SPICE-001,Turmeric Powder,193
+West District,2025-11-09,RICE-001,Basmati Rice,119
+West District,2025-11-09,WHEAT-001,Wheat Flour,175
+West District,2025-11-09,SUGAR-001,White Sugar,99
+West District,2025-11-09,OIL-001,Cooking Oil,122
+West District,2025-11-09,PULSE-001,Red Lentils,250
+West District,2025-11-09,PULSE-002,Chickpeas,167
+West District,2025-11-09,SALT-001,Iodized Salt,135
+West District,2025-11-09,TEA-001,Black Tea,94
+West District,2025-11-09,MILK-001,Powdered Milk,155
+West District,2025-11-09,SPICE-001,Turmeric Powder,152
+North District,2025-11-08,RICE-001,Basmati Rice,121
+North District,2025-11-08,WHEAT-001,Wheat Flour,139
+North District,2025-11-08,SUGAR-001,White Sugar,151
+North District,2025-11-08,OIL-001,Cooking Oil,156
+North District,2025-11-08,PULSE-001,Red Lentils,94
+North District,2025-11-08,PULSE-002,Chickpeas,50
+North District,2025-11-08,SALT-001,Iodized Salt,98
+North District,2025-11-08,TEA-001,Black Tea,187
+North District,2025-11-08,MILK-001,Powdered Milk,74
+North District,2025-11-08,SPICE-001,Turmeric Powder,116
+South District,2025-11-08,RICE-001,Basmati Rice,138
+South District,2025-11-08,WHEAT-001,Wheat Flour,164
+South District,2025-11-08,SUGAR-001,White Sugar,95
+South District,2025-11-08,OIL-001,Cooking Oil,108
+South District,2025-11-08,PULSE-001,Red Lentils,198
+South District,2025-11-08,PULSE-002,Chickpeas,85
+South District,2025-11-08,SALT-001,Iodized Salt,94
+South District,2025-11-08,TEA-001,Black Tea,80
+South District,2025-11-08,MILK-001,Powdered Milk,58
+South District,2025-11-08,SPICE-001,Turmeric Powder,119
+East District,2025-11-08,RICE-001,Basmati Rice,138
+East District,2025-11-08,WHEAT-001,Wheat Flour,161
+East District,2025-11-08,SUGAR-001,White Sugar,153
+East District,2025-11-08,OIL-001,Cooking Oil,107
+East District,2025-11-08,PULSE-001,Red Lentils,74
+East District,2025-11-08,PULSE-002,Chickpeas,188
+East District,2025-11-08,SALT-001,Iodized Salt,116
+East District,2025-11-08,TEA-001,Black Tea,168
+East District,2025-11-08,MILK-001,Powdered Milk,188
+East District,2025-11-08,SPICE-001,Turmeric Powder,138
+West District,2025-11-08,RICE-001,Basmati Rice,131
+West District,2025-11-08,WHEAT-001,Wheat Flour,52
+West District,2025-11-08,SUGAR-001,White Sugar,125
+West District,2025-11-08,OIL-001,Cooking Oil,172
+West District,2025-11-08,PULSE-001,Red Lentils,60
+West District,2025-11-08,PULSE-002,Chickpeas,76
+West District,2025-11-08,SALT-001,Iodized Salt,124
+West District,2025-11-08,TEA-001,Black Tea,88
+West District,2025-11-08,MILK-001,Powdered Milk,169
+West District,2025-11-08,SPICE-001,Turmeric Powder,194
+North District,2025-11-07,RICE-001,Basmati Rice,117
+North District,2025-11-07,WHEAT-001,Wheat Flour,144
+North District,2025-11-07,SUGAR-001,White Sugar,121
+North District,2025-11-07,OIL-001,Cooking Oil,178
+North District,2025-11-07,PULSE-001,Red Lentils,77
+North District,2025-11-07,PULSE-002,Chickpeas,131
+North District,2025-11-07,SALT-001,Iodized Salt,75
+North District,2025-11-07,TEA-001,Black Tea,130
+North District,2025-11-07,MILK-001,Powdered Milk,68
+North District,2025-11-07,SPICE-001,Turmeric Powder,165
+South District,2025-11-07,RICE-001,Basmati Rice,147
+South District,2025-11-07,WHEAT-001,Wheat Flour,158
+South District,2025-11-07,SUGAR-001,White Sugar,186
+South District,2025-11-07,OIL-001,Cooking Oil,183
+South District,2025-11-07,PULSE-001,Red Lentils,88
+South District,2025-11-07,PULSE-002,Chickpeas,111
+South District,2025-11-07,SALT-001,Iodized Salt,171
+South District,2025-11-07,TEA-001,Black Tea,51
+South District,2025-11-07,MILK-001,Powdered Milk,103
+South District,2025-11-07,SPICE-001,Turmeric Powder,108
+East District,2025-11-07,RICE-001,Basmati Rice,80
+East District,2025-11-07,WHEAT-001,Wheat Flour,170
+East District,2025-11-07,SUGAR-001,White Sugar,73
+East District,2025-11-07,OIL-001,Cooking Oil,169
+East District,2025-11-07,PULSE-001,Red Lentils,183
+East District,2025-11-07,PULSE-002,Chickpeas,114
+East District,2025-11-07,SALT-001,Iodized Salt,52
+East District,2025-11-07,TEA-001,Black Tea,133
+East District,2025-11-07,MILK-001,Powdered Milk,163
+East District,2025-11-07,SPICE-001,Turmeric Powder,172
+West District,2025-11-07,RICE-001,Basmati Rice,181
+West District,2025-11-07,WHEAT-001,Wheat Flour,161
+West District,2025-11-07,SUGAR-001,White Sugar,66
+West District,2025-11-07,OIL-001,Cooking Oil,182
+West District,2025-11-07,PULSE-001,Red Lentils,156
+West District,2025-11-07,PULSE-002,Chickpeas,113
+West District,2025-11-07,SALT-001,Iodized Salt,128
+West District,2025-11-07,TEA-001,Black Tea,115
+West District,2025-11-07,MILK-001,Powdered Milk,111
+West District,2025-11-07,SPICE-001,Turmeric Powder,145
+North District,2025-11-06,RICE-001,Basmati Rice,58
+North District,2025-11-06,WHEAT-001,Wheat Flour,140
+North District,2025-11-06,SUGAR-001,White Sugar,194
+North District,2025-11-06,OIL-001,Cooking Oil,105
+North District,2025-11-06,PULSE-001,Red Lentils,136
+North District,2025-11-06,PULSE-002,Chickpeas,169
+North District,2025-11-06,SALT-001,Iodized Salt,150
+North District,2025-11-06,TEA-001,Black Tea,175
+North District,2025-11-06,MILK-001,Powdered Milk,57
+North District,2025-11-06,SPICE-001,Turmeric Powder,133
+South District,2025-11-06,RICE-001,Basmati Rice,142
+South District,2025-11-06,WHEAT-001,Wheat Flour,68
+South District,2025-11-06,SUGAR-001,White Sugar,56
+South District,2025-11-06,OIL-001,Cooking Oil,113
+South District,2025-11-06,PULSE-001,Red Lentils,148
+South District,2025-11-06,PULSE-002,Chickpeas,179
+South District,2025-11-06,SALT-001,Iodized Salt,160
+South District,2025-11-06,TEA-001,Black Tea,84
+South District,2025-11-06,MILK-001,Powdered Milk,166
+South District,2025-11-06,SPICE-001,Turmeric Powder,90
+East District,2025-11-06,RICE-001,Basmati Rice,83
+East District,2025-11-06,WHEAT-001,Wheat Flour,194
+East District,2025-11-06,SUGAR-001,White Sugar,137
+East District,2025-11-06,OIL-001,Cooking Oil,171
+East District,2025-11-06,PULSE-001,Red Lentils,61
+East District,2025-11-06,PULSE-002,Chickpeas,155
+East District,2025-11-06,SALT-001,Iodized Salt,130
+East District,2025-11-06,TEA-001,Black Tea,147
+East District,2025-11-06,MILK-001,Powdered Milk,173
+East District,2025-11-06,SPICE-001,Turmeric Powder,126
+West District,2025-11-06,RICE-001,Basmati Rice,186
+West District,2025-11-06,WHEAT-001,Wheat Flour,170
+West District,2025-11-06,SUGAR-001,White Sugar,98
+West District,2025-11-06,OIL-001,Cooking Oil,52
+West District,2025-11-06,PULSE-001,Red Lentils,133
+West District,2025-11-06,PULSE-002,Chickpeas,190
+West District,2025-11-06,SALT-001,Iodized Salt,153
+West District,2025-11-06,TEA-001,Black Tea,148
+West District,2025-11-06,MILK-001,Powdered Milk,160
+West District,2025-11-06,SPICE-001,Turmeric Powder,150
+North District,2025-11-05,RICE-001,Basmati Rice,131
+North District,2025-11-05,WHEAT-001,Wheat Flour,140
+North District,2025-11-05,SUGAR-001,White Sugar,102
+North District,2025-11-05,OIL-001,Cooking Oil,130
+North District,2025-11-05,PULSE-001,Red Lentils,101
+North District,2025-11-05,PULSE-002,Chickpeas,99
+North District,2025-11-05,SALT-001,Iodized Salt,63
+North District,2025-11-05,TEA-001,Black Tea,172
+North District,2025-11-05,MILK-001,Powdered Milk,54
+North District,2025-11-05,SPICE-001,Turmeric Powder,54
+South District,2025-11-05,RICE-001,Basmati Rice,51
+South District,2025-11-05,WHEAT-001,Wheat Flour,188
+South District,2025-11-05,SUGAR-001,White Sugar,66
+South District,2025-11-05,OIL-001,Cooking Oil,162
+South District,2025-11-05,PULSE-001,Red Lentils,157
+South District,2025-11-05,PULSE-002,Chickpeas,93
+South District,2025-11-05,SALT-001,Iodized Salt,167
+South District,2025-11-05,TEA-001,Black Tea,100
+South District,2025-11-05,MILK-001,Powdered Milk,149
+South District,2025-11-05,SPICE-001,Turmeric Powder,179
+East District,2025-11-05,RICE-001,Basmati Rice,184
+East District,2025-11-05,WHEAT-001,Wheat Flour,104
+East District,2025-11-05,SUGAR-001,White Sugar,82
+East District,2025-11-05,OIL-001,Cooking Oil,146
+East District,2025-11-05,PULSE-001,Red Lentils,99
+East District,2025-11-05,PULSE-002,Chickpeas,68
+East District,2025-11-05,SALT-001,Iodized Salt,133
+East District,2025-11-05,TEA-001,Black Tea,86
+East District,2025-11-05,MILK-001,Powdered Milk,124
+East District,2025-11-05,SPICE-001,Turmeric Powder,64
+West District,2025-11-05,RICE-001,Basmati Rice,114
+West District,2025-11-05,WHEAT-001,Wheat Flour,170
+West District,2025-11-05,SUGAR-001,White Sugar,122
+West District,2025-11-05,OIL-001,Cooking Oil,72
+West District,2025-11-05,PULSE-001,Red Lentils,133
+West District,2025-11-05,PULSE-002,Chickpeas,115
+West District,2025-11-05,SALT-001,Iodized Salt,147
+West District,2025-11-05,TEA-001,Black Tea,86
+West District,2025-11-05,MILK-001,Powdered Milk,84
+West District,2025-11-05,SPICE-001,Turmeric Powder,84
+North District,2025-11-04,RICE-001,Basmati Rice,151
+North District,2025-11-04,WHEAT-001,Wheat Flour,64
+North District,2025-11-04,SUGAR-001,White Sugar,79
+North District,2025-11-04,OIL-001,Cooking Oil,194
+North District,2025-11-04,PULSE-001,Red Lentils,96
+North District,2025-11-04,PULSE-002,Chickpeas,153
+North District,2025-11-04,SALT-001,Iodized Salt,174
+North District,2025-11-04,TEA-001,Black Tea,145
+North District,2025-11-04,MILK-001,Powdered Milk,139
+North District,2025-11-04,SPICE-001,Turmeric Powder,137
+South District,2025-11-04,RICE-001,Basmati Rice,103
+South District,2025-11-04,WHEAT-001,Wheat Flour,53
+South District,2025-11-04,SUGAR-001,White Sugar,119
+South District,2025-11-04,OIL-001,Cooking Oil,99
+South District,2025-11-04,PULSE-001,Red Lentils,189
+South District,2025-11-04,PULSE-002,Chickpeas,56
+South District,2025-11-04,SALT-001,Iodized Salt,128
+South District,2025-11-04,TEA-001,Black Tea,71
+South District,2025-11-04,MILK-001,Powdered Milk,150
+South District,2025-11-04,SPICE-001,Turmeric Powder,124
+East District,2025-11-04,RICE-001,Basmati Rice,50
+East District,2025-11-04,WHEAT-001,Wheat Flour,73
+East District,2025-11-04,SUGAR-001,White Sugar,126
+East District,2025-11-04,OIL-001,Cooking Oil,174
+East District,2025-11-04,PULSE-001,Red Lentils,131
+East District,2025-11-04,PULSE-002,Chickpeas,170
+East District,2025-11-04,SALT-001,Iodized Salt,81
+East District,2025-11-04,TEA-001,Black Tea,52
+East District,2025-11-04,MILK-001,Powdered Milk,165
+East District,2025-11-04,SPICE-001,Turmeric Powder,70
+West District,2025-11-04,RICE-001,Basmati Rice,166
+West District,2025-11-04,WHEAT-001,Wheat Flour,172
+West District,2025-11-04,SUGAR-001,White Sugar,155
+West District,2025-11-04,OIL-001,Cooking Oil,162
+West District,2025-11-04,PULSE-001,Red Lentils,158
+West District,2025-11-04,PULSE-002,Chickpeas,69
+West District,2025-11-04,SALT-001,Iodized Salt,66
+West District,2025-11-04,TEA-001,Black Tea,168
+West District,2025-11-04,MILK-001,Powdered Milk,134
+West District,2025-11-04,SPICE-001,Turmeric Powder,161
+North District,2025-11-03,RICE-001,Basmati Rice,143
+North District,2025-11-03,WHEAT-001,Wheat Flour,99
+North District,2025-11-03,SUGAR-001,White Sugar,121
+North District,2025-11-03,OIL-001,Cooking Oil,70
+North District,2025-11-03,PULSE-001,Red Lentils,63
+North District,2025-11-03,PULSE-002,Chickpeas,155
+North District,2025-11-03,SALT-001,Iodized Salt,176
+North District,2025-11-03,TEA-001,Black Tea,84
+North District,2025-11-03,MILK-001,Powdered Milk,97
+North District,2025-11-03,SPICE-001,Turmeric Powder,153
+South District,2025-11-03,RICE-001,Basmati Rice,92
+South District,2025-11-03,WHEAT-001,Wheat Flour,84
+South District,2025-11-03,SUGAR-001,White Sugar,115
+South District,2025-11-03,OIL-001,Cooking Oil,197
+South District,2025-11-03,PULSE-001,Red Lentils,52
+South District,2025-11-03,PULSE-002,Chickpeas,186
+South District,2025-11-03,SALT-001,Iodized Salt,176
+South District,2025-11-03,TEA-001,Black Tea,154
+South District,2025-11-03,MILK-001,Powdered Milk,182
+South District,2025-11-03,SPICE-001,Turmeric Powder,96
+East District,2025-11-03,RICE-001,Basmati Rice,191
+East District,2025-11-03,WHEAT-001,Wheat Flour,170
+East District,2025-11-03,SUGAR-001,White Sugar,197
+East District,2025-11-03,OIL-001,Cooking Oil,185
+East District,2025-11-03,PULSE-001,Red Lentils,122
+East District,2025-11-03,PULSE-002,Chickpeas,179
+East District,2025-11-03,SALT-001,Iodized Salt,118
+East District,2025-11-03,TEA-001,Black Tea,71
+East District,2025-11-03,MILK-001,Powdered Milk,134
+East District,2025-11-03,SPICE-001,Turmeric Powder,106
+West District,2025-11-03,RICE-001,Basmati Rice,131
+West District,2025-11-03,WHEAT-001,Wheat Flour,75
+West District,2025-11-03,SUGAR-001,White Sugar,160
+West District,2025-11-03,OIL-001,Cooking Oil,125
+West District,2025-11-03,PULSE-001,Red Lentils,168
+West District,2025-11-03,PULSE-002,Chickpeas,116
+West District,2025-11-03,SALT-001,Iodized Salt,154
+West District,2025-11-03,TEA-001,Black Tea,172
+West District,2025-11-03,MILK-001,Powdered Milk,118
+West District,2025-11-03,SPICE-001,Turmeric Powder,121
+North District,2025-11-02,RICE-001,Basmati Rice,157
+North District,2025-11-02,WHEAT-001,Wheat Flour,180
+North District,2025-11-02,SUGAR-001,White Sugar,197
+North District,2025-11-02,OIL-001,Cooking Oil,103
+North District,2025-11-02,PULSE-001,Red Lentils,82
+North District,2025-11-02,PULSE-002,Chickpeas,182
+North District,2025-11-02,SALT-001,Iodized Salt,164
+North District,2025-11-02,TEA-001,Black Tea,79
+North District,2025-11-02,MILK-001,Powdered Milk,112
+North District,2025-11-02,SPICE-001,Turmeric Powder,152
+South District,2025-11-02,RICE-001,Basmati Rice,191
+South District,2025-11-02,WHEAT-001,Wheat Flour,111
+South District,2025-11-02,SUGAR-001,White Sugar,99
+South District,2025-11-02,OIL-001,Cooking Oil,166
+South District,2025-11-02,PULSE-001,Red Lentils,142
+South District,2025-11-02,PULSE-002,Chickpeas,154
+South District,2025-11-02,SALT-001,Iodized Salt,159
+South District,2025-11-02,TEA-001,Black Tea,93
+South District,2025-11-02,MILK-001,Powdered Milk,163
+South District,2025-11-02,SPICE-001,Turmeric Powder,158
+East District,2025-11-02,RICE-001,Basmati Rice,132
+East District,2025-11-02,WHEAT-001,Wheat Flour,147
+East District,2025-11-02,SUGAR-001,White Sugar,128
+East District,2025-11-02,OIL-001,Cooking Oil,99
+East District,2025-11-02,PULSE-001,Red Lentils,72
+East District,2025-11-02,PULSE-002,Chickpeas,185
+East District,2025-11-02,SALT-001,Iodized Salt,154
+East District,2025-11-02,TEA-001,Black Tea,183
+East District,2025-11-02,MILK-001,Powdered Milk,166
+East District,2025-11-02,SPICE-001,Turmeric Powder,134
+West District,2025-11-02,RICE-001,Basmati Rice,131
+West District,2025-11-02,WHEAT-001,Wheat Flour,113
+West District,2025-11-02,SUGAR-001,White Sugar,156
+West District,2025-11-02,OIL-001,Cooking Oil,173
+West District,2025-11-02,PULSE-001,Red Lentils,115
+West District,2025-11-02,PULSE-002,Chickpeas,177
+West District,2025-11-02,SALT-001,Iodized Salt,102
+West District,2025-11-02,TEA-001,Black Tea,182
+West District,2025-11-02,MILK-001,Powdered Milk,129
+West District,2025-11-02,SPICE-001,Turmeric Powder,136
+North District,2025-11-01,RICE-001,Basmati Rice,73
+North District,2025-11-01,WHEAT-001,Wheat Flour,101
+North District,2025-11-01,SUGAR-001,White Sugar,186
+North District,2025-11-01,OIL-001,Cooking Oil,82
+North District,2025-11-01,PULSE-001,Red Lentils,150
+North District,2025-11-01,PULSE-002,Chickpeas,155
+North District,2025-11-01,SALT-001,Iodized Salt,127
+North District,2025-11-01,TEA-001,Black Tea,62
+North District,2025-11-01,MILK-001,Powdered Milk,159
+North District,2025-11-01,SPICE-001,Turmeric Powder,94
+South District,2025-11-01,RICE-001,Basmati Rice,66
+South District,2025-11-01,WHEAT-001,Wheat Flour,131
+South District,2025-11-01,SUGAR-001,White Sugar,179
+South District,2025-11-01,OIL-001,Cooking Oil,178
+South District,2025-11-01,PULSE-001,Red Lentils,55
+South District,2025-11-01,PULSE-002,Chickpeas,138
+South District,2025-11-01,SALT-001,Iodized Salt,93
+South District,2025-11-01,TEA-001,Black Tea,189
+South District,2025-11-01,MILK-001,Powdered Milk,65
+South District,2025-11-01,SPICE-001,Turmeric Powder,83
+East District,2025-11-01,RICE-001,Basmati Rice,134
+East District,2025-11-01,WHEAT-001,Wheat Flour,108
+East District,2025-11-01,SUGAR-001,White Sugar,83
+East District,2025-11-01,OIL-001,Cooking Oil,162
+East District,2025-11-01,PULSE-001,Red Lentils,115
+East District,2025-11-01,PULSE-002,Chickpeas,196
+East District,2025-11-01,SALT-001,Iodized Salt,115
+East District,2025-11-01,TEA-001,Black Tea,174
+East District,2025-11-01,MILK-001,Powdered Milk,127
+East District,2025-11-01,SPICE-001,Turmeric Powder,113
+West District,2025-11-01,RICE-001,Basmati Rice,59
+West District,2025-11-01,WHEAT-001,Wheat Flour,153
+West District,2025-11-01,SUGAR-001,White Sugar,140
+West District,2025-11-01,OIL-001,Cooking Oil,142
+West District,2025-11-01,PULSE-001,Red Lentils,75
+West District,2025-11-01,PULSE-002,Chickpeas,176
+West District,2025-11-01,SALT-001,Iodized Salt,182
+West District,2025-11-01,TEA-001,Black Tea,110
+West District,2025-11-01,MILK-001,Powdered Milk,98
+West District,2025-11-01,SPICE-001,Turmeric Powder,83
+North District,2025-10-31,RICE-001,Basmati Rice,152
+North District,2025-10-31,WHEAT-001,Wheat Flour,128
+North District,2025-10-31,SUGAR-001,White Sugar,174
+North District,2025-10-31,OIL-001,Cooking Oil,74
+North District,2025-10-31,PULSE-001,Red Lentils,192
+North District,2025-10-31,PULSE-002,Chickpeas,183
+North District,2025-10-31,SALT-001,Iodized Salt,94
+North District,2025-10-31,TEA-001,Black Tea,119
+North District,2025-10-31,MILK-001,Powdered Milk,177
+North District,2025-10-31,SPICE-001,Turmeric Powder,127
+South District,2025-10-31,RICE-001,Basmati Rice,185
+South District,2025-10-31,WHEAT-001,Wheat Flour,160
+South District,2025-10-31,SUGAR-001,White Sugar,113
+South District,2025-10-31,OIL-001,Cooking Oil,165
+South District,2025-10-31,PULSE-001,Red Lentils,117
+South District,2025-10-31,PULSE-002,Chickpeas,119
+South District,2025-10-31,SALT-001,Iodized Salt,145
+South District,2025-10-31,TEA-001,Black Tea,85
+South District,2025-10-31,MILK-001,Powdered Milk,117
+South District,2025-10-31,SPICE-001,Turmeric Powder,191
+East District,2025-10-31,RICE-001,Basmati Rice,126
+East District,2025-10-31,WHEAT-001,Wheat Flour,94
+East District,2025-10-31,SUGAR-001,White Sugar,85
+East District,2025-10-31,OIL-001,Cooking Oil,151
+East District,2025-10-31,PULSE-001,Red Lentils,165
+East District,2025-10-31,PULSE-002,Chickpeas,149
+East District,2025-10-31,SALT-001,Iodized Salt,192
+East District,2025-10-31,TEA-001,Black Tea,104
+East District,2025-10-31,MILK-001,Powdered Milk,140
+East District,2025-10-31,SPICE-001,Turmeric Powder,182
+West District,2025-10-31,RICE-001,Basmati Rice,121
+West District,2025-10-31,WHEAT-001,Wheat Flour,67
+West District,2025-10-31,SUGAR-001,White Sugar,144
+West District,2025-10-31,OIL-001,Cooking Oil,107
+West District,2025-10-31,PULSE-001,Red Lentils,110
+West District,2025-10-31,PULSE-002,Chickpeas,144
+West District,2025-10-31,SALT-001,Iodized Salt,92
+West District,2025-10-31,TEA-001,Black Tea,168
+West District,2025-10-31,MILK-001,Powdered Milk,156
+West District,2025-10-31,SPICE-001,Turmeric Powder,73
+North District,2025-10-30,RICE-001,Basmati Rice,59
+North District,2025-10-30,WHEAT-001,Wheat Flour,182
+North District,2025-10-30,SUGAR-001,White Sugar,168
+North District,2025-10-30,OIL-001,Cooking Oil,71
+North District,2025-10-30,PULSE-001,Red Lentils,60
+North District,2025-10-30,PULSE-002,Chickpeas,74
+North District,2025-10-30,SALT-001,Iodized Salt,179
+North District,2025-10-30,TEA-001,Black Tea,190
+North District,2025-10-30,MILK-001,Powdered Milk,135
+North District,2025-10-30,SPICE-001,Turmeric Powder,193
+South District,2025-10-30,RICE-001,Basmati Rice,156
+South District,2025-10-30,WHEAT-001,Wheat Flour,172
+South District,2025-10-30,SUGAR-001,White Sugar,147
+South District,2025-10-30,OIL-001,Cooking Oil,157
+South District,2025-10-30,PULSE-001,Red Lentils,161
+South District,2025-10-30,PULSE-002,Chickpeas,184
+South District,2025-10-30,SALT-001,Iodized Salt,73
+South District,2025-10-30,TEA-001,Black Tea,164
+South District,2025-10-30,MILK-001,Powdered Milk,57
+South District,2025-10-30,SPICE-001,Turmeric Powder,80
+East District,2025-10-30,RICE-001,Basmati Rice,129
+East District,2025-10-30,WHEAT-001,Wheat Flour,80
+East District,2025-10-30,SUGAR-001,White Sugar,164
+East District,2025-10-30,OIL-001,Cooking Oil,100
+East District,2025-10-30,PULSE-001,Red Lentils,80
+East District,2025-10-30,PULSE-002,Chickpeas,146
+East District,2025-10-30,SALT-001,Iodized Salt,57
+East District,2025-10-30,TEA-001,Black Tea,145
+East District,2025-10-30,MILK-001,Powdered Milk,140
+East District,2025-10-30,SPICE-001,Turmeric Powder,129
+West District,2025-10-30,RICE-001,Basmati Rice,103
+West District,2025-10-30,WHEAT-001,Wheat Flour,112
+West District,2025-10-30,SUGAR-001,White Sugar,184
+West District,2025-10-30,OIL-001,Cooking Oil,72
+West District,2025-10-30,PULSE-001,Red Lentils,127
+West District,2025-10-30,PULSE-002,Chickpeas,196
+West District,2025-10-30,SALT-001,Iodized Salt,80
+West District,2025-10-30,TEA-001,Black Tea,51
+West District,2025-10-30,MILK-001,Powdered Milk,127
+West District,2025-10-30,SPICE-001,Turmeric Powder,69
+North District,2025-10-29,RICE-001,Basmati Rice,85
+North District,2025-10-29,WHEAT-001,Wheat Flour,148
+North District,2025-10-29,SUGAR-001,White Sugar,178
+North District,2025-10-29,OIL-001,Cooking Oil,165
+North District,2025-10-29,PULSE-001,Red Lentils,193
+North District,2025-10-29,PULSE-002,Chickpeas,119
+North District,2025-10-29,SALT-001,Iodized Salt,92
+North District,2025-10-29,TEA-001,Black Tea,84
+North District,2025-10-29,MILK-001,Powdered Milk,152
+North District,2025-10-29,SPICE-001,Turmeric Powder,110
+South District,2025-10-29,RICE-001,Basmati Rice,95
+South District,2025-10-29,WHEAT-001,Wheat Flour,192
+South District,2025-10-29,SUGAR-001,White Sugar,182
+South District,2025-10-29,OIL-001,Cooking Oil,67
+South District,2025-10-29,PULSE-001,Red Lentils,190
+South District,2025-10-29,PULSE-002,Chickpeas,162
+South District,2025-10-29,SALT-001,Iodized Salt,87
+South District,2025-10-29,TEA-001,Black Tea,165
+South District,2025-10-29,MILK-001,Powdered Milk,60
+South District,2025-10-29,SPICE-001,Turmeric Powder,89
+East District,2025-10-29,RICE-001,Basmati Rice,93
+East District,2025-10-29,WHEAT-001,Wheat Flour,116
+East District,2025-10-29,SUGAR-001,White Sugar,119
+East District,2025-10-29,OIL-001,Cooking Oil,85
+East District,2025-10-29,PULSE-001,Red Lentils,142
+East District,2025-10-29,PULSE-002,Chickpeas,77
+East District,2025-10-29,SALT-001,Iodized Salt,157
+East District,2025-10-29,TEA-001,Black Tea,68
+East District,2025-10-29,MILK-001,Powdered Milk,66
+East District,2025-10-29,SPICE-001,Turmeric Powder,138
+West District,2025-10-29,RICE-001,Basmati Rice,173
+West District,2025-10-29,WHEAT-001,Wheat Flour,169
+West District,2025-10-29,SUGAR-001,White Sugar,177
+West District,2025-10-29,OIL-001,Cooking Oil,94
+West District,2025-10-29,PULSE-001,Red Lentils,171
+West District,2025-10-29,PULSE-002,Chickpeas,106
+West District,2025-10-29,SALT-001,Iodized Salt,111
+West District,2025-10-29,TEA-001,Black Tea,72
+West District,2025-10-29,MILK-001,Powdered Milk,96
+West District,2025-10-29,SPICE-001,Turmeric Powder,65
+North District,2025-10-28,RICE-001,Basmati Rice,121
+North District,2025-10-28,WHEAT-001,Wheat Flour,165
+North District,2025-10-28,SUGAR-001,White Sugar,154
+North District,2025-10-28,OIL-001,Cooking Oil,156
+North District,2025-10-28,PULSE-001,Red Lentils,74
+North District,2025-10-28,PULSE-002,Chickpeas,150
+North District,2025-10-28,SALT-001,Iodized Salt,190
+North District,2025-10-28,TEA-001,Black Tea,198
+North District,2025-10-28,MILK-001,Powdered Milk,73
+North District,2025-10-28,SPICE-001,Turmeric Powder,164
+South District,2025-10-28,RICE-001,Basmati Rice,165
+South District,2025-10-28,WHEAT-001,Wheat Flour,172
+South District,2025-10-28,SUGAR-001,White Sugar,136
+South District,2025-10-28,OIL-001,Cooking Oil,199
+South District,2025-10-28,PULSE-001,Red Lentils,63
+South District,2025-10-28,PULSE-002,Chickpeas,197
+South District,2025-10-28,SALT-001,Iodized Salt,119
+South District,2025-10-28,TEA-001,Black Tea,130
+South District,2025-10-28,MILK-001,Powdered Milk,157
+South District,2025-10-28,SPICE-001,Turmeric Powder,69
+East District,2025-10-28,RICE-001,Basmati Rice,81
+East District,2025-10-28,WHEAT-001,Wheat Flour,100
+East District,2025-10-28,SUGAR-001,White Sugar,195
+East District,2025-10-28,OIL-001,Cooking Oil,127
+East District,2025-10-28,PULSE-001,Red Lentils,136
+East District,2025-10-28,PULSE-002,Chickpeas,167
+East District,2025-10-28,SALT-001,Iodized Salt,110
+East District,2025-10-28,TEA-001,Black Tea,120
+East District,2025-10-28,MILK-001,Powdered Milk,103
+East District,2025-10-28,SPICE-001,Turmeric Powder,84
+West District,2025-10-28,RICE-001,Basmati Rice,112
+West District,2025-10-28,WHEAT-001,Wheat Flour,167
+West District,2025-10-28,SUGAR-001,White Sugar,168
+West District,2025-10-28,OIL-001,Cooking Oil,180
+West District,2025-10-28,PULSE-001,Red Lentils,193
+West District,2025-10-28,PULSE-002,Chickpeas,185
+West District,2025-10-28,SALT-001,Iodized Salt,128
+West District,2025-10-28,TEA-001,Black Tea,157
+West District,2025-10-28,MILK-001,Powdered Milk,67
+West District,2025-10-28,SPICE-001,Turmeric Powder,103
+North District,2025-10-27,RICE-001,Basmati Rice,80
+North District,2025-10-27,WHEAT-001,Wheat Flour,174
+North District,2025-10-27,SUGAR-001,White Sugar,150
+North District,2025-10-27,OIL-001,Cooking Oil,80
+North District,2025-10-27,PULSE-001,Red Lentils,188
+North District,2025-10-27,PULSE-002,Chickpeas,189
+North District,2025-10-27,SALT-001,Iodized Salt,127
+North District,2025-10-27,TEA-001,Black Tea,51
+North District,2025-10-27,MILK-001,Powdered Milk,129
+North District,2025-10-27,SPICE-001,Turmeric Powder,160
+South District,2025-10-27,RICE-001,Basmati Rice,77
+South District,2025-10-27,WHEAT-001,Wheat Flour,177
+South District,2025-10-27,SUGAR-001,White Sugar,127
+South District,2025-10-27,OIL-001,Cooking Oil,122
+South District,2025-10-27,PULSE-001,Red Lentils,143
+South District,2025-10-27,PULSE-002,Chickpeas,160
+South District,2025-10-27,SALT-001,Iodized Salt,118
+South District,2025-10-27,TEA-001,Black Tea,91
+South District,2025-10-27,MILK-001,Powdered Milk,180
+South District,2025-10-27,SPICE-001,Turmeric Powder,173
+East District,2025-10-27,RICE-001,Basmati Rice,91
+East District,2025-10-27,WHEAT-001,Wheat Flour,115
+East District,2025-10-27,SUGAR-001,White Sugar,192
+East District,2025-10-27,OIL-001,Cooking Oil,176
+East District,2025-10-27,PULSE-001,Red Lentils,99
+East District,2025-10-27,PULSE-002,Chickpeas,195
+East District,2025-10-27,SALT-001,Iodized Salt,56
+East District,2025-10-27,TEA-001,Black Tea,89
+East District,2025-10-27,MILK-001,Powdered Milk,138
+East District,2025-10-27,SPICE-001,Turmeric Powder,93
+West District,2025-10-27,RICE-001,Basmati Rice,95
+West District,2025-10-27,WHEAT-001,Wheat Flour,164
+West District,2025-10-27,SUGAR-001,White Sugar,135
+West District,2025-10-27,OIL-001,Cooking Oil,171
+West District,2025-10-27,PULSE-001,Red Lentils,101
+West District,2025-10-27,PULSE-002,Chickpeas,186
+West District,2025-10-27,SALT-001,Iodized Salt,159
+West District,2025-10-27,TEA-001,Black Tea,103
+West District,2025-10-27,MILK-001,Powdered Milk,165
+West District,2025-10-27,SPICE-001,Turmeric Powder,185
+North District,2025-10-26,RICE-001,Basmati Rice,173
+North District,2025-10-26,WHEAT-001,Wheat Flour,171
+North District,2025-10-26,SUGAR-001,White Sugar,183
+North District,2025-10-26,OIL-001,Cooking Oil,175
+North District,2025-10-26,PULSE-001,Red Lentils,113
+North District,2025-10-26,PULSE-002,Chickpeas,87
+North District,2025-10-26,SALT-001,Iodized Salt,90
+North District,2025-10-26,TEA-001,Black Tea,103
+North District,2025-10-26,MILK-001,Powdered Milk,51
+North District,2025-10-26,SPICE-001,Turmeric Powder,73
+South District,2025-10-26,RICE-001,Basmati Rice,126
+South District,2025-10-26,WHEAT-001,Wheat Flour,106
+South District,2025-10-26,SUGAR-001,White Sugar,138
+South District,2025-10-26,OIL-001,Cooking Oil,147
+South District,2025-10-26,PULSE-001,Red Lentils,91
+South District,2025-10-26,PULSE-002,Chickpeas,132
+South District,2025-10-26,SALT-001,Iodized Salt,106
+South District,2025-10-26,TEA-001,Black Tea,104
+South District,2025-10-26,MILK-001,Powdered Milk,73
+South District,2025-10-26,SPICE-001,Turmeric Powder,197
+East District,2025-10-26,RICE-001,Basmati Rice,80
+East District,2025-10-26,WHEAT-001,Wheat Flour,83
+East District,2025-10-26,SUGAR-001,White Sugar,143
+East District,2025-10-26,OIL-001,Cooking Oil,177
+East District,2025-10-26,PULSE-001,Red Lentils,91
+East District,2025-10-26,PULSE-002,Chickpeas,185
+East District,2025-10-26,SALT-001,Iodized Salt,99
+East District,2025-10-26,TEA-001,Black Tea,71
+East District,2025-10-26,MILK-001,Powdered Milk,144
+East District,2025-10-26,SPICE-001,Turmeric Powder,139
+West District,2025-10-26,RICE-001,Basmati Rice,63
+West District,2025-10-26,WHEAT-001,Wheat Flour,118
+West District,2025-10-26,SUGAR-001,White Sugar,90
+West District,2025-10-26,OIL-001,Cooking Oil,157
+West District,2025-10-26,PULSE-001,Red Lentils,70
+West District,2025-10-26,PULSE-002,Chickpeas,197
+West District,2025-10-26,SALT-001,Iodized Salt,60
+West District,2025-10-26,TEA-001,Black Tea,161
+West District,2025-10-26,MILK-001,Powdered Milk,161
+West District,2025-10-26,SPICE-001,Turmeric Powder,118
+North District,2025-10-25,RICE-001,Basmati Rice,77
+North District,2025-10-25,WHEAT-001,Wheat Flour,65
+North District,2025-10-25,SUGAR-001,White Sugar,126
+North District,2025-10-25,OIL-001,Cooking Oil,149
+North District,2025-10-25,PULSE-001,Red Lentils,124
+North District,2025-10-25,PULSE-002,Chickpeas,161
+North District,2025-10-25,SALT-001,Iodized Salt,157
+North District,2025-10-25,TEA-001,Black Tea,136
+North District,2025-10-25,MILK-001,Powdered Milk,132
+North District,2025-10-25,SPICE-001,Turmeric Powder,143
+South District,2025-10-25,RICE-001,Basmati Rice,187
+South District,2025-10-25,WHEAT-001,Wheat Flour,154
+South District,2025-10-25,SUGAR-001,White Sugar,154
+South District,2025-10-25,OIL-001,Cooking Oil,61
+South District,2025-10-25,PULSE-001,Red Lentils,178
+South District,2025-10-25,PULSE-002,Chickpeas,145
+South District,2025-10-25,SALT-001,Iodized Salt,103
+South District,2025-10-25,TEA-001,Black Tea,110
+South District,2025-10-25,MILK-001,Powdered Milk,126
+South District,2025-10-25,SPICE-001,Turmeric Powder,52
+East District,2025-10-25,RICE-001,Basmati Rice,50
+East District,2025-10-25,WHEAT-001,Wheat Flour,90
+East District,2025-10-25,SUGAR-001,White Sugar,92
+East District,2025-10-25,OIL-001,Cooking Oil,111
+East District,2025-10-25,PULSE-001,Red Lentils,181
+East District,2025-10-25,PULSE-002,Chickpeas,104
+East District,2025-10-25,SALT-001,Iodized Salt,62
+East District,2025-10-25,TEA-001,Black Tea,173
+East District,2025-10-25,MILK-001,Powdered Milk,162
+East District,2025-10-25,SPICE-001,Turmeric Powder,154
+West District,2025-10-25,RICE-001,Basmati Rice,53
+West District,2025-10-25,WHEAT-001,Wheat Flour,77
+West District,2025-10-25,SUGAR-001,White Sugar,193
+West District,2025-10-25,OIL-001,Cooking Oil,109
+West District,2025-10-25,PULSE-001,Red Lentils,169
+West District,2025-10-25,PULSE-002,Chickpeas,193
+West District,2025-10-25,SALT-001,Iodized Salt,142
+West District,2025-10-25,TEA-001,Black Tea,94
+West District,2025-10-25,MILK-001,Powdered Milk,184
+West District,2025-10-25,SPICE-001,Turmeric Powder,84
+North District,2025-10-24,RICE-001,Basmati Rice,167
+North District,2025-10-24,WHEAT-001,Wheat Flour,63
+North District,2025-10-24,SUGAR-001,White Sugar,51
+North District,2025-10-24,OIL-001,Cooking Oil,54
+North District,2025-10-24,PULSE-001,Red Lentils,57
+North District,2025-10-24,PULSE-002,Chickpeas,187
+North District,2025-10-24,SALT-001,Iodized Salt,193
+North District,2025-10-24,TEA-001,Black Tea,196
+North District,2025-10-24,MILK-001,Powdered Milk,167
+North District,2025-10-24,SPICE-001,Turmeric Powder,69
+South District,2025-10-24,RICE-001,Basmati Rice,82
+South District,2025-10-24,WHEAT-001,Wheat Flour,136
+South District,2025-10-24,SUGAR-001,White Sugar,193
+South District,2025-10-24,OIL-001,Cooking Oil,185
+South District,2025-10-24,PULSE-001,Red Lentils,121
+South District,2025-10-24,PULSE-002,Chickpeas,124
+South District,2025-10-24,SALT-001,Iodized Salt,76
+South District,2025-10-24,TEA-001,Black Tea,165
+South District,2025-10-24,MILK-001,Powdered Milk,151
+South District,2025-10-24,SPICE-001,Turmeric Powder,55
+East District,2025-10-24,RICE-001,Basmati Rice,135
+East District,2025-10-24,WHEAT-001,Wheat Flour,193
+East District,2025-10-24,SUGAR-001,White Sugar,104
+East District,2025-10-24,OIL-001,Cooking Oil,162
+East District,2025-10-24,PULSE-001,Red Lentils,89
+East District,2025-10-24,PULSE-002,Chickpeas,53
+East District,2025-10-24,SALT-001,Iodized Salt,180
+East District,2025-10-24,TEA-001,Black Tea,105
+East District,2025-10-24,MILK-001,Powdered Milk,111
+East District,2025-10-24,SPICE-001,Turmeric Powder,181
+West District,2025-10-24,RICE-001,Basmati Rice,160
+West District,2025-10-24,WHEAT-001,Wheat Flour,142
+West District,2025-10-24,SUGAR-001,White Sugar,162
+West District,2025-10-24,OIL-001,Cooking Oil,113
+West District,2025-10-24,PULSE-001,Red Lentils,85
+West District,2025-10-24,PULSE-002,Chickpeas,162
+West District,2025-10-24,SALT-001,Iodized Salt,53
+West District,2025-10-24,TEA-001,Black Tea,190
+West District,2025-10-24,MILK-001,Powdered Milk,56
+West District,2025-10-24,SPICE-001,Turmeric Powder,169
+North District,2025-10-23,RICE-001,Basmati Rice,183
+North District,2025-10-23,WHEAT-001,Wheat Flour,173
+North District,2025-10-23,SUGAR-001,White Sugar,112
+North District,2025-10-23,OIL-001,Cooking Oil,133
+North District,2025-10-23,PULSE-001,Red Lentils,137
+North District,2025-10-23,PULSE-002,Chickpeas,160
+North District,2025-10-23,SALT-001,Iodized Salt,104
+North District,2025-10-23,TEA-001,Black Tea,106
+North District,2025-10-23,MILK-001,Powdered Milk,128
+North District,2025-10-23,SPICE-001,Turmeric Powder,168
+South District,2025-10-23,RICE-001,Basmati Rice,105
+South District,2025-10-23,WHEAT-001,Wheat Flour,131
+South District,2025-10-23,SUGAR-001,White Sugar,176
+South District,2025-10-23,OIL-001,Cooking Oil,173
+South District,2025-10-23,PULSE-001,Red Lentils,59
+South District,2025-10-23,PULSE-002,Chickpeas,61
+South District,2025-10-23,SALT-001,Iodized Salt,134
+South District,2025-10-23,TEA-001,Black Tea,50
+South District,2025-10-23,MILK-001,Powdered Milk,94
+South District,2025-10-23,SPICE-001,Turmeric Powder,188
+East District,2025-10-23,RICE-001,Basmati Rice,53
+East District,2025-10-23,WHEAT-001,Wheat Flour,78
+East District,2025-10-23,SUGAR-001,White Sugar,112
+East District,2025-10-23,OIL-001,Cooking Oil,147
+East District,2025-10-23,PULSE-001,Red Lentils,142
+East District,2025-10-23,PULSE-002,Chickpeas,179
+East District,2025-10-23,SALT-001,Iodized Salt,112
+East District,2025-10-23,TEA-001,Black Tea,144
+East District,2025-10-23,MILK-001,Powdered Milk,166
+East District,2025-10-23,SPICE-001,Turmeric Powder,101
+West District,2025-10-23,RICE-001,Basmati Rice,79
+West District,2025-10-23,WHEAT-001,Wheat Flour,87
+West District,2025-10-23,SUGAR-001,White Sugar,196
+West District,2025-10-23,OIL-001,Cooking Oil,117
+West District,2025-10-23,PULSE-001,Red Lentils,135
+West District,2025-10-23,PULSE-002,Chickpeas,75
+West District,2025-10-23,SALT-001,Iodized Salt,161
+West District,2025-10-23,TEA-001,Black Tea,182
+West District,2025-10-23,MILK-001,Powdered Milk,188
+West District,2025-10-23,SPICE-001,Turmeric Powder,85
+North District,2025-10-22,RICE-001,Basmati Rice,83
+North District,2025-10-22,WHEAT-001,Wheat Flour,178
+North District,2025-10-22,SUGAR-001,White Sugar,174
+North District,2025-10-22,OIL-001,Cooking Oil,186
+North District,2025-10-22,PULSE-001,Red Lentils,63
+North District,2025-10-22,PULSE-002,Chickpeas,96
+North District,2025-10-22,SALT-001,Iodized Salt,132
+North District,2025-10-22,TEA-001,Black Tea,163
+North District,2025-10-22,MILK-001,Powdered Milk,113
+North District,2025-10-22,SPICE-001,Turmeric Powder,189
+South District,2025-10-22,RICE-001,Basmati Rice,171
+South District,2025-10-22,WHEAT-001,Wheat Flour,64
+South District,2025-10-22,SUGAR-001,White Sugar,153
+South District,2025-10-22,OIL-001,Cooking Oil,69
+South District,2025-10-22,PULSE-001,Red Lentils,175
+South District,2025-10-22,PULSE-002,Chickpeas,60
+South District,2025-10-22,SALT-001,Iodized Salt,52
+South District,2025-10-22,TEA-001,Black Tea,180
+South District,2025-10-22,MILK-001,Powdered Milk,110
+South District,2025-10-22,SPICE-001,Turmeric Powder,103
+East District,2025-10-22,RICE-001,Basmati Rice,65
+East District,2025-10-22,WHEAT-001,Wheat Flour,158
+East District,2025-10-22,SUGAR-001,White Sugar,172
+East District,2025-10-22,OIL-001,Cooking Oil,71
+East District,2025-10-22,PULSE-001,Red Lentils,179
+East District,2025-10-22,PULSE-002,Chickpeas,123
+East District,2025-10-22,SALT-001,Iodized Salt,186
+East District,2025-10-22,TEA-001,Black Tea,95
+East District,2025-10-22,MILK-001,Powdered Milk,86
+East District,2025-10-22,SPICE-001,Turmeric Powder,165
+West District,2025-10-22,RICE-001,Basmati Rice,107
+West District,2025-10-22,WHEAT-001,Wheat Flour,187
+West District,2025-10-22,SUGAR-001,White Sugar,195
+West District,2025-10-22,OIL-001,Cooking Oil,189
+West District,2025-10-22,PULSE-001,Red Lentils,189
+West District,2025-10-22,PULSE-002,Chickpeas,112
+West District,2025-10-22,SALT-001,Iodized Salt,114
+West District,2025-10-22,TEA-001,Black Tea,62
+West District,2025-10-22,MILK-001,Powdered Milk,162
+West District,2025-10-22,SPICE-001,Turmeric Powder,199
+North District,2025-10-21,RICE-001,Basmati Rice,187
+North District,2025-10-21,WHEAT-001,Wheat Flour,119
+North District,2025-10-21,SUGAR-001,White Sugar,150
+North District,2025-10-21,OIL-001,Cooking Oil,124
+North District,2025-10-21,PULSE-001,Red Lentils,59
+North District,2025-10-21,PULSE-002,Chickpeas,65
+North District,2025-10-21,SALT-001,Iodized Salt,123
+North District,2025-10-21,TEA-001,Black Tea,50
+North District,2025-10-21,MILK-001,Powdered Milk,52
+North District,2025-10-21,SPICE-001,Turmeric Powder,180
+South District,2025-10-21,RICE-001,Basmati Rice,139
+South District,2025-10-21,WHEAT-001,Wheat Flour,151
+South District,2025-10-21,SUGAR-001,White Sugar,137
+South District,2025-10-21,OIL-001,Cooking Oil,117
+South District,2025-10-21,PULSE-001,Red Lentils,74
+South District,2025-10-21,PULSE-002,Chickpeas,118
+South District,2025-10-21,SALT-001,Iodized Salt,61
+South District,2025-10-21,TEA-001,Black Tea,199
+South District,2025-10-21,MILK-001,Powdered Milk,154
+South District,2025-10-21,SPICE-001,Turmeric Powder,82
+East District,2025-10-21,RICE-001,Basmati Rice,99
+East District,2025-10-21,WHEAT-001,Wheat Flour,131
+East District,2025-10-21,SUGAR-001,White Sugar,188
+East District,2025-10-21,OIL-001,Cooking Oil,152
+East District,2025-10-21,PULSE-001,Red Lentils,107
+East District,2025-10-21,PULSE-002,Chickpeas,103
+East District,2025-10-21,SALT-001,Iodized Salt,168
+East District,2025-10-21,TEA-001,Black Tea,50
+East District,2025-10-21,MILK-001,Powdered Milk,119
+East District,2025-10-21,SPICE-001,Turmeric Powder,156
+West District,2025-10-21,RICE-001,Basmati Rice,84
+West District,2025-10-21,WHEAT-001,Wheat Flour,51
+West District,2025-10-21,SUGAR-001,White Sugar,183
+West District,2025-10-21,OIL-001,Cooking Oil,164
+West District,2025-10-21,PULSE-001,Red Lentils,145
+West District,2025-10-21,PULSE-002,Chickpeas,192
+West District,2025-10-21,SALT-001,Iodized Salt,186
+West District,2025-10-21,TEA-001,Black Tea,197
+West District,2025-10-21,MILK-001,Powdered Milk,114
+West District,2025-10-21,SPICE-001,Turmeric Powder,123
+North District,2025-10-20,RICE-001,Basmati Rice,69
+North District,2025-10-20,WHEAT-001,Wheat Flour,197
+North District,2025-10-20,SUGAR-001,White Sugar,169
+North District,2025-10-20,OIL-001,Cooking Oil,60
+North District,2025-10-20,PULSE-001,Red Lentils,121
+North District,2025-10-20,PULSE-002,Chickpeas,129
+North District,2025-10-20,SALT-001,Iodized Salt,94
+North District,2025-10-20,TEA-001,Black Tea,50
+North District,2025-10-20,MILK-001,Powdered Milk,123
+North District,2025-10-20,SPICE-001,Turmeric Powder,192
+South District,2025-10-20,RICE-001,Basmati Rice,181
+South District,2025-10-20,WHEAT-001,Wheat Flour,163
+South District,2025-10-20,SUGAR-001,White Sugar,91
+South District,2025-10-20,OIL-001,Cooking Oil,61
+South District,2025-10-20,PULSE-001,Red Lentils,183
+South District,2025-10-20,PULSE-002,Chickpeas,164
+South District,2025-10-20,SALT-001,Iodized Salt,68
+South District,2025-10-20,TEA-001,Black Tea,97
+South District,2025-10-20,MILK-001,Powdered Milk,151
+South District,2025-10-20,SPICE-001,Turmeric Powder,75
+East District,2025-10-20,RICE-001,Basmati Rice,89
+East District,2025-10-20,WHEAT-001,Wheat Flour,57
+East District,2025-10-20,SUGAR-001,White Sugar,185
+East District,2025-10-20,OIL-001,Cooking Oil,113
+East District,2025-10-20,PULSE-001,Red Lentils,174
+East District,2025-10-20,PULSE-002,Chickpeas,94
+East District,2025-10-20,SALT-001,Iodized Salt,118
+East District,2025-10-20,TEA-001,Black Tea,185
+East District,2025-10-20,MILK-001,Powdered Milk,139
+East District,2025-10-20,SPICE-001,Turmeric Powder,79
+West District,2025-10-20,RICE-001,Basmati Rice,197
+West District,2025-10-20,WHEAT-001,Wheat Flour,175
+West District,2025-10-20,SUGAR-001,White Sugar,50
+West District,2025-10-20,OIL-001,Cooking Oil,74
+West District,2025-10-20,PULSE-001,Red Lentils,52
+West District,2025-10-20,PULSE-002,Chickpeas,83
+West District,2025-10-20,SALT-001,Iodized Salt,159
+West District,2025-10-20,TEA-001,Black Tea,135
+West District,2025-10-20,MILK-001,Powdered Milk,183
+West District,2025-10-20,SPICE-001,Turmeric Powder,198
+North District,2025-10-19,RICE-001,Basmati Rice,95
+North District,2025-10-19,WHEAT-001,Wheat Flour,129
+North District,2025-10-19,SUGAR-001,White Sugar,108
+North District,2025-10-19,OIL-001,Cooking Oil,186
+North District,2025-10-19,PULSE-001,Red Lentils,140
+North District,2025-10-19,PULSE-002,Chickpeas,76
+North District,2025-10-19,SALT-001,Iodized Salt,152
+North District,2025-10-19,TEA-001,Black Tea,158
+North District,2025-10-19,MILK-001,Powdered Milk,142
+North District,2025-10-19,SPICE-001,Turmeric Powder,75
+South District,2025-10-19,RICE-001,Basmati Rice,85
+South District,2025-10-19,WHEAT-001,Wheat Flour,100
+South District,2025-10-19,SUGAR-001,White Sugar,188
+South District,2025-10-19,OIL-001,Cooking Oil,74
+South District,2025-10-19,PULSE-001,Red Lentils,71
+South District,2025-10-19,PULSE-002,Chickpeas,67
+South District,2025-10-19,SALT-001,Iodized Salt,93
+South District,2025-10-19,TEA-001,Black Tea,114
+South District,2025-10-19,MILK-001,Powdered Milk,73
+South District,2025-10-19,SPICE-001,Turmeric Powder,96
+East District,2025-10-19,RICE-001,Basmati Rice,64
+East District,2025-10-19,WHEAT-001,Wheat Flour,116
+East District,2025-10-19,SUGAR-001,White Sugar,151
+East District,2025-10-19,OIL-001,Cooking Oil,69
+East District,2025-10-19,PULSE-001,Red Lentils,193
+East District,2025-10-19,PULSE-002,Chickpeas,138
+East District,2025-10-19,SALT-001,Iodized Salt,106
+East District,2025-10-19,TEA-001,Black Tea,108
+East District,2025-10-19,MILK-001,Powdered Milk,197
+East District,2025-10-19,SPICE-001,Turmeric Powder,126
+West District,2025-10-19,RICE-001,Basmati Rice,88
+West District,2025-10-19,WHEAT-001,Wheat Flour,61
+West District,2025-10-19,SUGAR-001,White Sugar,118
+West District,2025-10-19,OIL-001,Cooking Oil,64
+West District,2025-10-19,PULSE-001,Red Lentils,186
+West District,2025-10-19,PULSE-002,Chickpeas,59
+West District,2025-10-19,SALT-001,Iodized Salt,108
+West District,2025-10-19,TEA-001,Black Tea,199
+West District,2025-10-19,MILK-001,Powdered Milk,186
+West District,2025-10-19,SPICE-001,Turmeric Powder,59
+North District,2025-10-18,RICE-001,Basmati Rice,58
+North District,2025-10-18,WHEAT-001,Wheat Flour,155
+North District,2025-10-18,SUGAR-001,White Sugar,60
+North District,2025-10-18,OIL-001,Cooking Oil,102
+North District,2025-10-18,PULSE-001,Red Lentils,177
+North District,2025-10-18,PULSE-002,Chickpeas,67
+North District,2025-10-18,SALT-001,Iodized Salt,50
+North District,2025-10-18,TEA-001,Black Tea,54
+North District,2025-10-18,MILK-001,Powdered Milk,132
+North District,2025-10-18,SPICE-001,Turmeric Powder,103
+South District,2025-10-18,RICE-001,Basmati Rice,141
+South District,2025-10-18,WHEAT-001,Wheat Flour,90
+South District,2025-10-18,SUGAR-001,White Sugar,97
+South District,2025-10-18,OIL-001,Cooking Oil,142
+South District,2025-10-18,PULSE-001,Red Lentils,91
+South District,2025-10-18,PULSE-002,Chickpeas,191
+South District,2025-10-18,SALT-001,Iodized Salt,160
+South District,2025-10-18,TEA-001,Black Tea,69
+South District,2025-10-18,MILK-001,Powdered Milk,162
+South District,2025-10-18,SPICE-001,Turmeric Powder,66
+East District,2025-10-18,RICE-001,Basmati Rice,83
+East District,2025-10-18,WHEAT-001,Wheat Flour,63
+East District,2025-10-18,SUGAR-001,White Sugar,101
+East District,2025-10-18,OIL-001,Cooking Oil,106
+East District,2025-10-18,PULSE-001,Red Lentils,198
+East District,2025-10-18,PULSE-002,Chickpeas,132
+East District,2025-10-18,SALT-001,Iodized Salt,63
+East District,2025-10-18,TEA-001,Black Tea,101
+East District,2025-10-18,MILK-001,Powdered Milk,99
+East District,2025-10-18,SPICE-001,Turmeric Powder,183
+West District,2025-10-18,RICE-001,Basmati Rice,181
+West District,2025-10-18,WHEAT-001,Wheat Flour,84
+West District,2025-10-18,SUGAR-001,White Sugar,104
+West District,2025-10-18,OIL-001,Cooking Oil,55
+West District,2025-10-18,PULSE-001,Red Lentils,176
+West District,2025-10-18,PULSE-002,Chickpeas,104
+West District,2025-10-18,SALT-001,Iodized Salt,153
+West District,2025-10-18,TEA-001,Black Tea,131
+West District,2025-10-18,MILK-001,Powdered Milk,66
+West District,2025-10-18,SPICE-001,Turmeric Powder,122
+North District,2025-10-17,RICE-001,Basmati Rice,196
+North District,2025-10-17,WHEAT-001,Wheat Flour,63
+North District,2025-10-17,SUGAR-001,White Sugar,172
+North District,2025-10-17,OIL-001,Cooking Oil,123
+North District,2025-10-17,PULSE-001,Red Lentils,95
+North District,2025-10-17,PULSE-002,Chickpeas,165
+North District,2025-10-17,SALT-001,Iodized Salt,191
+North District,2025-10-17,TEA-001,Black Tea,77
+North District,2025-10-17,MILK-001,Powdered Milk,112
+North District,2025-10-17,SPICE-001,Turmeric Powder,82
+South District,2025-10-17,RICE-001,Basmati Rice,59
+South District,2025-10-17,WHEAT-001,Wheat Flour,140
+South District,2025-10-17,SUGAR-001,White Sugar,99
+South District,2025-10-17,OIL-001,Cooking Oil,155
+South District,2025-10-17,PULSE-001,Red Lentils,128
+South District,2025-10-17,PULSE-002,Chickpeas,119
+South District,2025-10-17,SALT-001,Iodized Salt,112
+South District,2025-10-17,TEA-001,Black Tea,90
+South District,2025-10-17,MILK-001,Powdered Milk,163
+South District,2025-10-17,SPICE-001,Turmeric Powder,81
+East District,2025-10-17,RICE-001,Basmati Rice,190
+East District,2025-10-17,WHEAT-001,Wheat Flour,92
+East District,2025-10-17,SUGAR-001,White Sugar,87
+East District,2025-10-17,OIL-001,Cooking Oil,187
+East District,2025-10-17,PULSE-001,Red Lentils,150
+East District,2025-10-17,PULSE-002,Chickpeas,168
+East District,2025-10-17,SALT-001,Iodized Salt,115
+East District,2025-10-17,TEA-001,Black Tea,181
+East District,2025-10-17,MILK-001,Powdered Milk,66
+East District,2025-10-17,SPICE-001,Turmeric Powder,193
+West District,2025-10-17,RICE-001,Basmati Rice,109
+West District,2025-10-17,WHEAT-001,Wheat Flour,160
+West District,2025-10-17,SUGAR-001,White Sugar,78
+West District,2025-10-17,OIL-001,Cooking Oil,56
+West District,2025-10-17,PULSE-001,Red Lentils,154
+West District,2025-10-17,PULSE-002,Chickpeas,51
+West District,2025-10-17,SALT-001,Iodized Salt,85
+West District,2025-10-17,TEA-001,Black Tea,171
+West District,2025-10-17,MILK-001,Powdered Milk,128
+West District,2025-10-17,SPICE-001,Turmeric Powder,112
+North District,2025-10-16,RICE-001,Basmati Rice,53
+North District,2025-10-16,WHEAT-001,Wheat Flour,84
+North District,2025-10-16,SUGAR-001,White Sugar,131
+North District,2025-10-16,OIL-001,Cooking Oil,76
+North District,2025-10-16,PULSE-001,Red Lentils,59
+North District,2025-10-16,PULSE-002,Chickpeas,189
+North District,2025-10-16,SALT-001,Iodized Salt,135
+North District,2025-10-16,TEA-001,Black Tea,56
+North District,2025-10-16,MILK-001,Powdered Milk,52
+North District,2025-10-16,SPICE-001,Turmeric Powder,130
+South District,2025-10-16,RICE-001,Basmati Rice,145
+South District,2025-10-16,WHEAT-001,Wheat Flour,57
+South District,2025-10-16,SUGAR-001,White Sugar,180
+South District,2025-10-16,OIL-001,Cooking Oil,166
+South District,2025-10-16,PULSE-001,Red Lentils,108
+South District,2025-10-16,PULSE-002,Chickpeas,151
+South District,2025-10-16,SALT-001,Iodized Salt,145
+South District,2025-10-16,TEA-001,Black Tea,193
+South District,2025-10-16,MILK-001,Powdered Milk,177
+South District,2025-10-16,SPICE-001,Turmeric Powder,182
+East District,2025-10-16,RICE-001,Basmati Rice,123
+East District,2025-10-16,WHEAT-001,Wheat Flour,104
+East District,2025-10-16,SUGAR-001,White Sugar,93
+East District,2025-10-16,OIL-001,Cooking Oil,155
+East District,2025-10-16,PULSE-001,Red Lentils,195
+East District,2025-10-16,PULSE-002,Chickpeas,147
+East District,2025-10-16,SALT-001,Iodized Salt,109
+East District,2025-10-16,TEA-001,Black Tea,163
+East District,2025-10-16,MILK-001,Powdered Milk,111
+East District,2025-10-16,SPICE-001,Turmeric Powder,189
+West District,2025-10-16,RICE-001,Basmati Rice,66
+West District,2025-10-16,WHEAT-001,Wheat Flour,137
+West District,2025-10-16,SUGAR-001,White Sugar,156
+West District,2025-10-16,OIL-001,Cooking Oil,102
+West District,2025-10-16,PULSE-001,Red Lentils,166
+West District,2025-10-16,PULSE-002,Chickpeas,140
+West District,2025-10-16,SALT-001,Iodized Salt,122
+West District,2025-10-16,TEA-001,Black Tea,144
+West District,2025-10-16,MILK-001,Powdered Milk,80
+West District,2025-10-16,SPICE-001,Turmeric Powder,171
+North District,2025-10-15,RICE-001,Basmati Rice,192
+North District,2025-10-15,WHEAT-001,Wheat Flour,148
+North District,2025-10-15,SUGAR-001,White Sugar,192
+North District,2025-10-15,OIL-001,Cooking Oil,113
+North District,2025-10-15,PULSE-001,Red Lentils,93
+North District,2025-10-15,PULSE-002,Chickpeas,186
+North District,2025-10-15,SALT-001,Iodized Salt,69
+North District,2025-10-15,TEA-001,Black Tea,158
+North District,2025-10-15,MILK-001,Powdered Milk,147
+North District,2025-10-15,SPICE-001,Turmeric Powder,188
+South District,2025-10-15,RICE-001,Basmati Rice,129
+South District,2025-10-15,WHEAT-001,Wheat Flour,187
+South District,2025-10-15,SUGAR-001,White Sugar,104
+South District,2025-10-15,OIL-001,Cooking Oil,93
+South District,2025-10-15,PULSE-001,Red Lentils,172
+South District,2025-10-15,PULSE-002,Chickpeas,69
+South District,2025-10-15,SALT-001,Iodized Salt,52
+South District,2025-10-15,TEA-001,Black Tea,152
+South District,2025-10-15,MILK-001,Powdered Milk,71
+South District,2025-10-15,SPICE-001,Turmeric Powder,95
+East District,2025-10-15,RICE-001,Basmati Rice,110
+East District,2025-10-15,WHEAT-001,Wheat Flour,117
+East District,2025-10-15,SUGAR-001,White Sugar,69
+East District,2025-10-15,OIL-001,Cooking Oil,141
+East District,2025-10-15,PULSE-001,Red Lentils,81
+East District,2025-10-15,PULSE-002,Chickpeas,120
+East District,2025-10-15,SALT-001,Iodized Salt,182
+East District,2025-10-15,TEA-001,Black Tea,96
+East District,2025-10-15,MILK-001,Powdered Milk,56
+East District,2025-10-15,SPICE-001,Turmeric Powder,165
+West District,2025-10-15,RICE-001,Basmati Rice,171
+West District,2025-10-15,WHEAT-001,Wheat Flour,141
+West District,2025-10-15,SUGAR-001,White Sugar,195
+West District,2025-10-15,OIL-001,Cooking Oil,77
+West District,2025-10-15,PULSE-001,Red Lentils,81
+West District,2025-10-15,PULSE-002,Chickpeas,187
+West District,2025-10-15,SALT-001,Iodized Salt,153
+West District,2025-10-15,TEA-001,Black Tea,85
+West District,2025-10-15,MILK-001,Powdered Milk,162
+West District,2025-10-15,SPICE-001,Turmeric Powder,163
+North District,2025-10-14,RICE-001,Basmati Rice,158
+North District,2025-10-14,WHEAT-001,Wheat Flour,112
+North District,2025-10-14,SUGAR-001,White Sugar,73
+North District,2025-10-14,OIL-001,Cooking Oil,127
+North District,2025-10-14,PULSE-001,Red Lentils,134
+North District,2025-10-14,PULSE-002,Chickpeas,117
+North District,2025-10-14,SALT-001,Iodized Salt,92
+North District,2025-10-14,TEA-001,Black Tea,64
+North District,2025-10-14,MILK-001,Powdered Milk,52
+North District,2025-10-14,SPICE-001,Turmeric Powder,136
+South District,2025-10-14,RICE-001,Basmati Rice,82
+South District,2025-10-14,WHEAT-001,Wheat Flour,63
+South District,2025-10-14,SUGAR-001,White Sugar,168
+South District,2025-10-14,OIL-001,Cooking Oil,182
+South District,2025-10-14,PULSE-001,Red Lentils,120
+South District,2025-10-14,PULSE-002,Chickpeas,167
+South District,2025-10-14,SALT-001,Iodized Salt,118
+South District,2025-10-14,TEA-001,Black Tea,86
+South District,2025-10-14,MILK-001,Powdered Milk,185
+South District,2025-10-14,SPICE-001,Turmeric Powder,181
+East District,2025-10-14,RICE-001,Basmati Rice,170
+East District,2025-10-14,WHEAT-001,Wheat Flour,100
+East District,2025-10-14,SUGAR-001,White Sugar,50
+East District,2025-10-14,OIL-001,Cooking Oil,185
+East District,2025-10-14,PULSE-001,Red Lentils,117
+East District,2025-10-14,PULSE-002,Chickpeas,174
+East District,2025-10-14,SALT-001,Iodized Salt,147
+East District,2025-10-14,TEA-001,Black Tea,161
+East District,2025-10-14,MILK-001,Powdered Milk,159
+East District,2025-10-14,SPICE-001,Turmeric Powder,199
+West District,2025-10-14,RICE-001,Basmati Rice,184
+West District,2025-10-14,WHEAT-001,Wheat Flour,80
+West District,2025-10-14,SUGAR-001,White Sugar,121
+West District,2025-10-14,OIL-001,Cooking Oil,181
+West District,2025-10-14,PULSE-001,Red Lentils,149
+West District,2025-10-14,PULSE-002,Chickpeas,134
+West District,2025-10-14,SALT-001,Iodized Salt,115
+West District,2025-10-14,TEA-001,Black Tea,192
+West District,2025-10-14,MILK-001,Powdered Milk,118
+West District,2025-10-14,SPICE-001,Turmeric Powder,148
+North District,2025-10-13,RICE-001,Basmati Rice,94
+North District,2025-10-13,WHEAT-001,Wheat Flour,120
+North District,2025-10-13,SUGAR-001,White Sugar,91
+North District,2025-10-13,OIL-001,Cooking Oil,158
+North District,2025-10-13,PULSE-001,Red Lentils,174
+North District,2025-10-13,PULSE-002,Chickpeas,101
+North District,2025-10-13,SALT-001,Iodized Salt,73
+North District,2025-10-13,TEA-001,Black Tea,154
+North District,2025-10-13,MILK-001,Powdered Milk,93
+North District,2025-10-13,SPICE-001,Turmeric Powder,190
+South District,2025-10-13,RICE-001,Basmati Rice,95
+South District,2025-10-13,WHEAT-001,Wheat Flour,147
+South District,2025-10-13,SUGAR-001,White Sugar,131
+South District,2025-10-13,OIL-001,Cooking Oil,188
+South District,2025-10-13,PULSE-001,Red Lentils,145
+South District,2025-10-13,PULSE-002,Chickpeas,197
+South District,2025-10-13,SALT-001,Iodized Salt,114
+South District,2025-10-13,TEA-001,Black Tea,164
+South District,2025-10-13,MILK-001,Powdered Milk,178
+South District,2025-10-13,SPICE-001,Turmeric Powder,135
+East District,2025-10-13,RICE-001,Basmati Rice,59
+East District,2025-10-13,WHEAT-001,Wheat Flour,135
+East District,2025-10-13,SUGAR-001,White Sugar,92
+East District,2025-10-13,OIL-001,Cooking Oil,134
+East District,2025-10-13,PULSE-001,Red Lentils,125
+East District,2025-10-13,PULSE-002,Chickpeas,87
+East District,2025-10-13,SALT-001,Iodized Salt,117
+East District,2025-10-13,TEA-001,Black Tea,86
+East District,2025-10-13,MILK-001,Powdered Milk,130
+East District,2025-10-13,SPICE-001,Turmeric Powder,156
+West District,2025-10-13,RICE-001,Basmati Rice,144
+West District,2025-10-13,WHEAT-001,Wheat Flour,175
+West District,2025-10-13,SUGAR-001,White Sugar,179
+West District,2025-10-13,OIL-001,Cooking Oil,119
+West District,2025-10-13,PULSE-001,Red Lentils,153
+West District,2025-10-13,PULSE-002,Chickpeas,183
+West District,2025-10-13,SALT-001,Iodized Salt,150
+West District,2025-10-13,TEA-001,Black Tea,157
+West District,2025-10-13,MILK-001,Powdered Milk,109
+West District,2025-10-13,SPICE-001,Turmeric Powder,54
+North District,2025-10-12,RICE-001,Basmati Rice,169
+North District,2025-10-12,WHEAT-001,Wheat Flour,192
+North District,2025-10-12,SUGAR-001,White Sugar,93
+North District,2025-10-12,OIL-001,Cooking Oil,183
+North District,2025-10-12,PULSE-001,Red Lentils,92
+North District,2025-10-12,PULSE-002,Chickpeas,70
+North District,2025-10-12,SALT-001,Iodized Salt,150
+North District,2025-10-12,TEA-001,Black Tea,68
+North District,2025-10-12,MILK-001,Powdered Milk,91
+North District,2025-10-12,SPICE-001,Turmeric Powder,71
+South District,2025-10-12,RICE-001,Basmati Rice,163
+South District,2025-10-12,WHEAT-001,Wheat Flour,121
+South District,2025-10-12,SUGAR-001,White Sugar,68
+South District,2025-10-12,OIL-001,Cooking Oil,116
+South District,2025-10-12,PULSE-001,Red Lentils,126
+South District,2025-10-12,PULSE-002,Chickpeas,154
+South District,2025-10-12,SALT-001,Iodized Salt,89
+South District,2025-10-12,TEA-001,Black Tea,83
+South District,2025-10-12,MILK-001,Powdered Milk,85
+South District,2025-10-12,SPICE-001,Turmeric Powder,187
+East District,2025-10-12,RICE-001,Basmati Rice,161
+East District,2025-10-12,WHEAT-001,Wheat Flour,114
+East District,2025-10-12,SUGAR-001,White Sugar,67
+East District,2025-10-12,OIL-001,Cooking Oil,50
+East District,2025-10-12,PULSE-001,Red Lentils,95
+East District,2025-10-12,PULSE-002,Chickpeas,148
+East District,2025-10-12,SALT-001,Iodized Salt,53
+East District,2025-10-12,TEA-001,Black Tea,69
+East District,2025-10-12,MILK-001,Powdered Milk,106
+East District,2025-10-12,SPICE-001,Turmeric Powder,89
+West District,2025-10-12,RICE-001,Basmati Rice,107
+West District,2025-10-12,WHEAT-001,Wheat Flour,126
+West District,2025-10-12,SUGAR-001,White Sugar,158
+West District,2025-10-12,OIL-001,Cooking Oil,131
+West District,2025-10-12,PULSE-001,Red Lentils,156
+West District,2025-10-12,PULSE-002,Chickpeas,61
+West District,2025-10-12,SALT-001,Iodized Salt,95
+West District,2025-10-12,TEA-001,Black Tea,163
+West District,2025-10-12,MILK-001,Powdered Milk,104
+West District,2025-10-12,SPICE-001,Turmeric Powder,73
+North District,2025-10-11,RICE-001,Basmati Rice,130
+North District,2025-10-11,WHEAT-001,Wheat Flour,111
+North District,2025-10-11,SUGAR-001,White Sugar,80
+North District,2025-10-11,OIL-001,Cooking Oil,64
+North District,2025-10-11,PULSE-001,Red Lentils,152
+North District,2025-10-11,PULSE-002,Chickpeas,52
+North District,2025-10-11,SALT-001,Iodized Salt,108
+North District,2025-10-11,TEA-001,Black Tea,53
+North District,2025-10-11,MILK-001,Powdered Milk,115
+North District,2025-10-11,SPICE-001,Turmeric Powder,115
+South District,2025-10-11,RICE-001,Basmati Rice,73
+South District,2025-10-11,WHEAT-001,Wheat Flour,162
+South District,2025-10-11,SUGAR-001,White Sugar,162
+South District,2025-10-11,OIL-001,Cooking Oil,117
+South District,2025-10-11,PULSE-001,Red Lentils,67
+South District,2025-10-11,PULSE-002,Chickpeas,79
+South District,2025-10-11,SALT-001,Iodized Salt,82
+South District,2025-10-11,TEA-001,Black Tea,78
+South District,2025-10-11,MILK-001,Powdered Milk,166
+South District,2025-10-11,SPICE-001,Turmeric Powder,64
+East District,2025-10-11,RICE-001,Basmati Rice,177
+East District,2025-10-11,WHEAT-001,Wheat Flour,64
+East District,2025-10-11,SUGAR-001,White Sugar,163
+East District,2025-10-11,OIL-001,Cooking Oil,101
+East District,2025-10-11,PULSE-001,Red Lentils,64
+East District,2025-10-11,PULSE-002,Chickpeas,94
+East District,2025-10-11,SALT-001,Iodized Salt,137
+East District,2025-10-11,TEA-001,Black Tea,96
+East District,2025-10-11,MILK-001,Powdered Milk,119
+East District,2025-10-11,SPICE-001,Turmeric Powder,103
+West District,2025-10-11,RICE-001,Basmati Rice,72
+West District,2025-10-11,WHEAT-001,Wheat Flour,126
+West District,2025-10-11,SUGAR-001,White Sugar,68
+West District,2025-10-11,OIL-001,Cooking Oil,194
+West District,2025-10-11,PULSE-001,Red Lentils,130
+West District,2025-10-11,PULSE-002,Chickpeas,190
+West District,2025-10-11,SALT-001,Iodized Salt,184
+West District,2025-10-11,TEA-001,Black Tea,179
+West District,2025-10-11,MILK-001,Powdered Milk,137
+West District,2025-10-11,SPICE-001,Turmeric Powder,76

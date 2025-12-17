@@ -1,0 +1,11 @@
+id,sku,name,unit,reorder_point,reorder_qty
+1,RICE-001,Basmati Rice,kg,500,2000
+2,WHEAT-001,Wheat Flour,kg,400,1500
+3,SUGAR-001,White Sugar,kg,300,1000
+4,OIL-001,Cooking Oil,liter,200,800
+5,PULSE-001,Red Lentils,kg,250,1000
+6,PULSE-002,Chickpeas,kg,200,800
+7,SALT-001,Iodized Salt,kg,150,600
+8,TEA-001,Black Tea,kg,100,400
+9,MILK-001,Powdered Milk,kg,180,700
+10,SPICE-001,Turmeric Powder,kg,80,300

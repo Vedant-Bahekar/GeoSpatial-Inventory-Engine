@@ -1,0 +1,32 @@
+order_id,house_code,house_name,warehouse_code,warehouse_name,order_date,status,event_tag,total_qty
+34,H-N005,Cedar House,WH-N01,North Central Warehouse,2025-11-09 15:36:43,COMPLETED,,3
+33,H-W004,Twilight House,WH-W01,West Side Warehouse,2025-11-09 01:11:26,COMPLETED,,2
+32,H-W003,Evening House,WH-W01,West Side Warehouse,2025-11-09 01:10:56,COMPLETED,,51
+13,H-S006,Jasmine House,WH-S01,South Main Warehouse,2025-11-08 01:05:39,COMPLETED,,246
+17,H-E003,Morning House,WH-E01,East Hub Warehouse,2025-11-02 01:05:39,COMPLETED,,183
+25,H-W004,Twilight House,WH-W01,West Side Warehouse,2025-11-02 01:05:39,COMPLETED,,77
+15,H-E001,Sunrise House,WH-E01,East Hub Warehouse,2025-11-01 01:05:39,COMPLETED,,177
+28,H-C004,City Hall House,WH-W01,West Side Warehouse,2025-10-31 01:05:39,COMPLETED,,156
+4,H-N004,Birch House,WH-N01,North Central Warehouse,2025-10-30 01:05:39,COMPLETED,,242
+16,H-E002,Dawn House,WH-E01,East Hub Warehouse,2025-10-30 01:05:39,COMPLETED,,222
+22,H-W001,Sunset House,WH-W01,West Side Warehouse,2025-10-27 01:05:39,COMPLETED,,204
+23,H-W002,Dusk House,WH-W01,West Side Warehouse,2025-10-26 01:05:39,COMPLETED,,56
+10,H-S003,Daisy House,WH-S01,South Main Warehouse,2025-10-25 01:05:39,COMPLETED,,92
+11,H-S004,Tulip House,WH-S01,South Main Warehouse,2025-10-25 01:05:39,COMPLETED,,56
+20,H-E006,Daybreak House,WH-E01,East Hub Warehouse,2025-10-25 01:05:39,COMPLETED,,57
+3,H-N003,Pine House,WH-N01,North Central Warehouse,2025-10-24 01:05:39,COMPLETED,,168
+27,H-W006,Starlight House,WH-W01,West Side Warehouse,2025-10-24 01:05:39,COMPLETED,,50
+1,H-N001,Maple House,WH-N01,North Central Warehouse,2025-10-23 01:05:39,COMPLETED,,73
+12,H-S005,Orchid House,WH-S01,South Main Warehouse,2025-10-23 01:05:39,COMPLETED,,200
+18,H-E004,Horizon House,WH-E01,East Hub Warehouse,2025-10-23 01:05:39,COMPLETED,,238
+21,H-C003,Town Center House,WH-E01,East Hub Warehouse,2025-10-23 01:05:39,COMPLETED,,219
+6,H-N006,Elm House,WH-N01,North Central Warehouse,2025-10-22 01:05:39,COMPLETED,,79
+9,H-S002,Lily House,WH-S01,South Main Warehouse,2025-10-20 01:05:39,COMPLETED,,71
+24,H-W003,Evening House,WH-W01,West Side Warehouse,2025-10-18 01:05:39,COMPLETED,,191
+5,H-N005,Cedar House,WH-N01,North Central Warehouse,2025-10-17 01:05:39,COMPLETED,,248
+14,H-C002,Market Square House,WH-S01,South Main Warehouse,2025-10-17 01:05:39,COMPLETED,,234
+8,H-S001,Rose House,WH-S01,South Main Warehouse,2025-10-16 01:05:39,COMPLETED,,134
+7,H-C001,Central Plaza House,WH-N01,North Central Warehouse,2025-10-15 01:05:39,COMPLETED,,226
+2,H-N002,Oak House,WH-N01,North Central Warehouse,2025-10-14 01:05:39,COMPLETED,,56
+19,H-E005,Aurora House,WH-E01,East Hub Warehouse,2025-10-12 01:05:39,COMPLETED,,223
+26,H-W005,Moonlight House,WH-W01,West Side Warehouse,2025-10-12 01:05:39,COMPLETED,,105

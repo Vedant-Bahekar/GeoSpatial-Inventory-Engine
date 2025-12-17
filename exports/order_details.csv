@@ -1,0 +1,88 @@
+order_id,order_date,house_name,warehouse_name,sku,item_name,quantity,status
+34,2025-11-09 15:36:43,Cedar House,North Central Warehouse,RICE-001,Basmati Rice,3,COMPLETED
+33,2025-11-09 01:11:26,Twilight House,West Side Warehouse,PULSE-001,Red Lentils,2,COMPLETED
+32,2025-11-09 01:10:56,Evening House,West Side Warehouse,PULSE-001,Red Lentils,51,COMPLETED
+13,2025-11-08 01:05:39,Jasmine House,South Main Warehouse,TEA-001,Black Tea,25,COMPLETED
+13,2025-11-08 01:05:39,Jasmine House,South Main Warehouse,SUGAR-001,White Sugar,21,COMPLETED
+13,2025-11-08 01:05:39,Jasmine House,South Main Warehouse,PULSE-001,Red Lentils,47,COMPLETED
+17,2025-11-02 01:05:39,Morning House,East Hub Warehouse,RICE-001,Basmati Rice,40,COMPLETED
+17,2025-11-02 01:05:39,Morning House,East Hub Warehouse,SPICE-001,Turmeric Powder,51,COMPLETED
+17,2025-11-02 01:05:39,Morning House,East Hub Warehouse,OIL-001,Cooking Oil,27,COMPLETED
+25,2025-11-02 01:05:39,Twilight House,West Side Warehouse,OIL-001,Cooking Oil,31,COMPLETED
+25,2025-11-02 01:05:39,Twilight House,West Side Warehouse,SPICE-001,Turmeric Powder,40,COMPLETED
+25,2025-11-02 01:05:39,Twilight House,West Side Warehouse,RICE-001,Basmati Rice,43,COMPLETED
+15,2025-11-01 01:05:39,Sunrise House,East Hub Warehouse,TEA-001,Black Tea,48,COMPLETED
+15,2025-11-01 01:05:39,Sunrise House,East Hub Warehouse,PULSE-002,Chickpeas,43,COMPLETED
+15,2025-11-01 01:05:39,Sunrise House,East Hub Warehouse,PULSE-002,Chickpeas,45,COMPLETED
+28,2025-10-31 01:05:39,City Hall House,West Side Warehouse,MILK-001,Powdered Milk,26,COMPLETED
+28,2025-10-31 01:05:39,City Hall House,West Side Warehouse,WHEAT-001,Wheat Flour,57,COMPLETED
+28,2025-10-31 01:05:39,City Hall House,West Side Warehouse,WHEAT-001,Wheat Flour,56,COMPLETED
+4,2025-10-30 01:05:39,Birch House,North Central Warehouse,SALT-001,Iodized Salt,35,COMPLETED
+4,2025-10-30 01:05:39,Birch House,North Central Warehouse,SALT-001,Iodized Salt,35,COMPLETED
+4,2025-10-30 01:05:39,Birch House,North Central Warehouse,TEA-001,Black Tea,16,COMPLETED
+16,2025-10-30 01:05:39,Dawn House,East Hub Warehouse,SPICE-001,Turmeric Powder,39,COMPLETED
+16,2025-10-30 01:05:39,Dawn House,East Hub Warehouse,WHEAT-001,Wheat Flour,47,COMPLETED
+16,2025-10-30 01:05:39,Dawn House,East Hub Warehouse,PULSE-001,Red Lentils,52,COMPLETED
+22,2025-10-27 01:05:39,Sunset House,West Side Warehouse,MILK-001,Powdered Milk,54,COMPLETED
+22,2025-10-27 01:05:39,Sunset House,West Side Warehouse,RICE-001,Basmati Rice,27,COMPLETED
+22,2025-10-27 01:05:39,Sunset House,West Side Warehouse,TEA-001,Black Tea,38,COMPLETED
+23,2025-10-26 01:05:39,Dusk House,West Side Warehouse,SALT-001,Iodized Salt,46,COMPLETED
+23,2025-10-26 01:05:39,Dusk House,West Side Warehouse,SALT-001,Iodized Salt,51,COMPLETED
+23,2025-10-26 01:05:39,Dusk House,West Side Warehouse,OIL-001,Cooking Oil,16,COMPLETED
+10,2025-10-25 01:05:39,Daisy House,South Main Warehouse,OIL-001,Cooking Oil,51,COMPLETED
+10,2025-10-25 01:05:39,Daisy House,South Main Warehouse,RICE-001,Basmati Rice,53,COMPLETED
+10,2025-10-25 01:05:39,Daisy House,South Main Warehouse,RICE-001,Basmati Rice,53,COMPLETED
+11,2025-10-25 01:05:39,Tulip House,South Main Warehouse,WHEAT-001,Wheat Flour,57,COMPLETED
+11,2025-10-25 01:05:39,Tulip House,South Main Warehouse,OIL-001,Cooking Oil,59,COMPLETED
+11,2025-10-25 01:05:39,Tulip House,South Main Warehouse,MILK-001,Powdered Milk,21,COMPLETED
+20,2025-10-25 01:05:39,Daybreak House,East Hub Warehouse,SALT-001,Iodized Salt,26,COMPLETED
+20,2025-10-25 01:05:39,Daybreak House,East Hub Warehouse,SALT-001,Iodized Salt,32,COMPLETED
+20,2025-10-25 01:05:39,Daybreak House,East Hub Warehouse,WHEAT-001,Wheat Flour,29,COMPLETED
+3,2025-10-24 01:05:39,Pine House,North Central Warehouse,PULSE-002,Chickpeas,52,COMPLETED
+3,2025-10-24 01:05:39,Pine House,North Central Warehouse,SALT-001,Iodized Salt,53,COMPLETED
+3,2025-10-24 01:05:39,Pine House,North Central Warehouse,OIL-001,Cooking Oil,55,COMPLETED
+27,2025-10-24 01:05:39,Starlight House,West Side Warehouse,MILK-001,Powdered Milk,28,COMPLETED
+27,2025-10-24 01:05:39,Starlight House,West Side Warehouse,SUGAR-001,White Sugar,13,COMPLETED
+27,2025-10-24 01:05:39,Starlight House,West Side Warehouse,SALT-001,Iodized Salt,57,COMPLETED
+1,2025-10-23 01:05:39,Maple House,North Central Warehouse,TEA-001,Black Tea,14,COMPLETED
+1,2025-10-23 01:05:39,Maple House,North Central Warehouse,SUGAR-001,White Sugar,14,COMPLETED
+1,2025-10-23 01:05:39,Maple House,North Central Warehouse,SALT-001,Iodized Salt,10,COMPLETED
+12,2025-10-23 01:05:39,Orchid House,South Main Warehouse,SALT-001,Iodized Salt,41,COMPLETED
+12,2025-10-23 01:05:39,Orchid House,South Main Warehouse,WHEAT-001,Wheat Flour,43,COMPLETED
+12,2025-10-23 01:05:39,Orchid House,South Main Warehouse,RICE-001,Basmati Rice,18,COMPLETED
+18,2025-10-23 01:05:39,Horizon House,East Hub Warehouse,SALT-001,Iodized Salt,10,COMPLETED
+18,2025-10-23 01:05:39,Horizon House,East Hub Warehouse,SUGAR-001,White Sugar,10,COMPLETED
+18,2025-10-23 01:05:39,Horizon House,East Hub Warehouse,PULSE-001,Red Lentils,25,COMPLETED
+21,2025-10-23 01:05:39,Town Center House,East Hub Warehouse,PULSE-002,Chickpeas,32,COMPLETED
+21,2025-10-23 01:05:39,Town Center House,East Hub Warehouse,SALT-001,Iodized Salt,59,COMPLETED
+21,2025-10-23 01:05:39,Town Center House,East Hub Warehouse,SPICE-001,Turmeric Powder,46,COMPLETED
+6,2025-10-22 01:05:39,Elm House,North Central Warehouse,PULSE-001,Red Lentils,40,COMPLETED
+6,2025-10-22 01:05:39,Elm House,North Central Warehouse,TEA-001,Black Tea,45,COMPLETED
+6,2025-10-22 01:05:39,Elm House,North Central Warehouse,PULSE-001,Red Lentils,57,COMPLETED
+9,2025-10-20 01:05:39,Lily House,South Main Warehouse,MILK-001,Powdered Milk,27,COMPLETED
+9,2025-10-20 01:05:39,Lily House,South Main Warehouse,SUGAR-001,White Sugar,59,COMPLETED
+9,2025-10-20 01:05:39,Lily House,South Main Warehouse,OIL-001,Cooking Oil,43,COMPLETED
+24,2025-10-18 01:05:39,Evening House,West Side Warehouse,SALT-001,Iodized Salt,56,COMPLETED
+24,2025-10-18 01:05:39,Evening House,West Side Warehouse,SALT-001,Iodized Salt,33,COMPLETED
+24,2025-10-18 01:05:39,Evening House,West Side Warehouse,OIL-001,Cooking Oil,35,COMPLETED
+5,2025-10-17 01:05:39,Cedar House,North Central Warehouse,PULSE-001,Red Lentils,12,COMPLETED
+5,2025-10-17 01:05:39,Cedar House,North Central Warehouse,TEA-001,Black Tea,36,COMPLETED
+5,2025-10-17 01:05:39,Cedar House,North Central Warehouse,PULSE-001,Red Lentils,37,COMPLETED
+14,2025-10-17 01:05:39,Market Square House,South Main Warehouse,SUGAR-001,White Sugar,19,COMPLETED
+14,2025-10-17 01:05:39,Market Square House,South Main Warehouse,RICE-001,Basmati Rice,52,COMPLETED
+14,2025-10-17 01:05:39,Market Square House,South Main Warehouse,SPICE-001,Turmeric Powder,26,COMPLETED
+8,2025-10-16 01:05:39,Rose House,South Main Warehouse,OIL-001,Cooking Oil,33,COMPLETED
+8,2025-10-16 01:05:39,Rose House,South Main Warehouse,OIL-001,Cooking Oil,15,COMPLETED
+8,2025-10-16 01:05:39,Rose House,South Main Warehouse,SALT-001,Iodized Salt,58,COMPLETED
+7,2025-10-15 01:05:39,Central Plaza House,North Central Warehouse,PULSE-001,Red Lentils,39,COMPLETED
+7,2025-10-15 01:05:39,Central Plaza House,North Central Warehouse,PULSE-001,Red Lentils,39,COMPLETED
+7,2025-10-15 01:05:39,Central Plaza House,North Central Warehouse,PULSE-002,Chickpeas,48,COMPLETED
+2,2025-10-14 01:05:39,Oak House,North Central Warehouse,RICE-001,Basmati Rice,17,COMPLETED
+2,2025-10-14 01:05:39,Oak House,North Central Warehouse,SALT-001,Iodized Salt,48,COMPLETED
+2,2025-10-14 01:05:39,Oak House,North Central Warehouse,SPICE-001,Turmeric Powder,22,COMPLETED
+19,2025-10-12 01:05:39,Aurora House,East Hub Warehouse,WHEAT-001,Wheat Flour,51,COMPLETED
+19,2025-10-12 01:05:39,Aurora House,East Hub Warehouse,TEA-001,Black Tea,14,COMPLETED
+19,2025-10-12 01:05:39,Aurora House,East Hub Warehouse,OIL-001,Cooking Oil,26,COMPLETED
+26,2025-10-12 01:05:39,Moonlight House,West Side Warehouse,RICE-001,Basmati Rice,24,COMPLETED
+26,2025-10-12 01:05:39,Moonlight House,West Side Warehouse,SUGAR-001,White Sugar,35,COMPLETED
+26,2025-10-12 01:05:39,Moonlight House,West Side Warehouse,TEA-001,Black Tea,59,COMPLETED

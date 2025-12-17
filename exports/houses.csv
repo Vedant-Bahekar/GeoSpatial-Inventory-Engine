@@ -1,0 +1,29 @@
+id,code,name,area,warehouse,address,grid_row,grid_col
+1,H-N001,Maple House,North District,North Central Warehouse,10 Maple St,0,5
+2,H-N002,Oak House,North District,North Central Warehouse,12 Oak Ave,1,6
+3,H-N003,Pine House,North District,North Central Warehouse,14 Pine Rd,1,10
+4,H-N004,Birch House,North District,North Central Warehouse,16 Birch Ln,2,4
+5,H-N005,Cedar House,North District,North Central Warehouse,18 Cedar Dr,3,7
+6,H-N006,Elm House,North District,North Central Warehouse,20 Elm St,3,11
+7,H-S001,Rose House,South District,South Main Warehouse,22 Rose Ave,8,5
+8,H-S002,Lily House,South District,South Main Warehouse,24 Lily Rd,8,10
+9,H-S003,Daisy House,South District,South Main Warehouse,26 Daisy Ln,9,4
+10,H-S004,Tulip House,South District,South Main Warehouse,28 Tulip Dr,10,7
+11,H-S005,Orchid House,South District,South Main Warehouse,30 Orchid St,10,11
+12,H-S006,Jasmine House,South District,South Main Warehouse,32 Jasmine Ave,11,8
+13,H-E001,Sunrise House,East District,East Hub Warehouse,34 Sunrise Blvd,3,14
+14,H-E002,Dawn House,East District,East Hub Warehouse,36 Dawn St,4,16
+15,H-E003,Morning House,East District,East Hub Warehouse,38 Morning Ave,5,17
+16,H-E004,Horizon House,East District,East Hub Warehouse,40 Horizon Rd,6,14
+17,H-E005,Aurora House,East District,East Hub Warehouse,42 Aurora Ln,7,16
+18,H-E006,Daybreak House,East District,East Hub Warehouse,44 Daybreak Dr,8,15
+19,H-W001,Sunset House,West District,West Side Warehouse,46 Sunset Blvd,3,1
+20,H-W002,Dusk House,West District,West Side Warehouse,48 Dusk St,4,0
+21,H-W003,Evening House,West District,West Side Warehouse,50 Evening Ave,5,3
+22,H-W004,Twilight House,West District,West Side Warehouse,52 Twilight Rd,6,1
+23,H-W005,Moonlight House,West District,West Side Warehouse,54 Moonlight Ln,7,2
+24,H-W006,Starlight House,West District,West Side Warehouse,56 Starlight Dr,8,0
+25,H-C001,Central Plaza House,North District,North Central Warehouse,100 Central Plaza,5,8
+26,H-C002,Market Square House,South District,South Main Warehouse,102 Market Sq,6,9
+27,H-C003,Town Center House,East District,East Hub Warehouse,104 Town Center,7,10
+28,H-C004,City Hall House,West District,West Side Warehouse,106 City Hall Ave,4,7

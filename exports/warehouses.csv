@@ -1,0 +1,5 @@
+id,code,name,area,address,grid_row,grid_col
+1,WH-N01,North Central Warehouse,North District,123 North Ave,2,8
+2,WH-S01,South Main Warehouse,South District,456 South St,9,8
+3,WH-E01,East Hub Warehouse,East District,789 East Blvd,5,15
+4,WH-W01,West Side Warehouse,West District,321 West Rd,5,2
